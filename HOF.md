@@ -6,6 +6,18 @@
 - [데인저 클로즈 Danger Close - 하승현](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/605)
 - [구면인가 초면인가 Exists or New - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/614)
 - [끝날까? Halt? - 김민성](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/616)
+- [Farmer was Replaced - 송준](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/635)
+- [Prove to Move - 서주영](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/638)
+- [LAWBREAKERS: 2050 - Manuel Ahumada](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/639)
+- [확실하게해드립니다 - 이종욱](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/633)
+- [Invariant Arena - 박준우](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/641)
+- [unlink - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/582)
+- [link - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/595)
+- [tsort - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/607)
+- [pathchk - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/620)
+- [mkfifo - 김민성](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/608)
+- [sum - 송준](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/634)
+
 
 #### Essay 1: 계산불가능성 (Undecidability)
 - [풀 수 없음을 안다는 것 - 서주영](essay/2026-juyoung-undecidability.pdf)
