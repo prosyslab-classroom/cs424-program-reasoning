@@ -1,7 +1,7 @@
 # CS424 Hall of Fame
 
 ## 2026 Fall
-#### Social Contribution
+#### Social Contribution (게임)
 - [불변개구리 Invariant Frog - 서동휘](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/604)
 - [데인저 클로즈 Danger Close - 하승현](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/605)
 - [구면인가 초면인가 Exists or New - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/614)
@@ -11,13 +11,14 @@
 - [LAWBREAKERS: 2050 - Manuel Ahumada](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/639)
 - [확실하게해드립니다 - 이종욱](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/633)
 - [Invariant Arena - 박준우](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/641)
+
+#### Social Contribution (검증)
 - [unlink - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/582)
 - [link - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/595)
 - [tsort - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/607)
 - [pathchk - 전지호](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/620)
 - [mkfifo - 김민성](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/608)
 - [sum - 송준](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/634)
-
 
 #### Essay 1: 계산불가능성 (Undecidability)
 - [풀 수 없음을 안다는 것 - 서주영](essay/2026-juyoung-undecidability.pdf)
@@ -46,6 +47,8 @@
 | [<img src="https://github.com/user-attachments/assets/8e361c81-f8b6-4235-a69b-8be641ac1863" alt="Real-world Safety and Liveness" width="135" height="180">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/588)<br>[Real-world Safety and Liveness](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/588)<br>by [rowletter](https://github.com/rowletter) | [<img src="https://github.com/user-attachments/assets/f944c7e8-5f60-4a3e-937f-a111727d425e" alt="Collecting precondition" width="240" height="120">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/592)<br>[Collecting precondition](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/592)<br>by [songjoon](https://github.com/songjoon) | [<img src="https://github.com/user-attachments/assets/392846e7-e41d-49b9-b716-644abf81120c" alt="Proof with Dafny" width="240" height="135">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/589)<br>[Proof with Dafny](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/589)<br>by [rowletter](https://github.com/rowletter) |
 | 🎵 [Within the Spec](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/583) :1st_place_medal:<br>[Listen](https://drive.google.com/file/d/1f-9ICS4tmAXugErVwoddarKEXMBopqpj/view?usp=sharing)<br>by [maahumada](https://github.com/maahumada) | [<img src="https://github.com/user-attachments/assets/36683a6a-06f7-46cf-b270-f352bae0b618" alt="Small-Step Semantics Caravan" width="240" height="120">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/585)<br>[Small-Step Semantics Caravan](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/585) :2nd_place_medal:<br>by [shha-03](https://github.com/shha-03) | [<img src="https://github.com/user-attachments/assets/10821aee-d5e2-4c4f-a452-af50cf4f8831" alt="The Road to Validity" width="144" height="180">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/566)<br>[The Road to Validity](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/566)<br>by [nursioi](https://github.com/nursioi) |
 | [<img src="https://github.com/user-attachments/assets/862080f2-597f-40eb-af51-188f737c740b" alt="State-Space Hydra" width="144" height="180">](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/567)<br>[State-Space Hydra](https://github.com/prosyslab-classroom/cs424-program-reasoning/discussions/567)<br>by [nursioi](https://github.com/nursioi) |  |  |
+
+See the [ceremony photos](https://photos.app.goo.gl/JP23tsKuDVBny6h99)
 
 ## 2025 Fall
 #### Essay 1: 계산불가능성 (Undecidability)
